@@ -21,22 +21,24 @@
 
 // Solution
 
-const countApplesAndOranges = (s, t, a, b, apples, oranges) => {
-  let applesCount = 0;
-  let orangesCount = 0;
+// const countApplesAndOranges = (s, t, a, b, apples, oranges) => {
+//   let applesCount = 0;
+//   let orangesCount = 0;
 
-  for (let i = 0; i < apples.length; i++) {
-    if (apples[i] + a >= s && apples[i] + a <= t) {
-      applesCount++;
-    }
-  }
+//   for (let i = 0; i < apples.length; i++) {
+//     if (apples[i] + a >= s && apples[i] + a <= t) {
+//       applesCount++;
+//     }
+//   }
 
-  for (let i = 0; i < oranges.length; i++) {
-    if (oranges[i] + b >= s && oranges[i] + b <= t) {
-      orangesCount++;
-    }
-  }
+//   for (let i = 0; i < oranges.length; i++) {
+//     if (oranges[i] + b >= s && oranges[i] + b <= t) {
+//       orangesCount++;
+//     }
+//   }
 
-  console.log(applesCount);
-  console.log(orangesCount);
-};
+//   console.log(applesCount);
+//   console.log(orangesCount);
+// };
+
+const kangaroo = (x1, v1, x2, v2) => {};
